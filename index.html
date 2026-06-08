@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="b-white.png" type="image/png">
+    <title>Edem Goodness</title>
+    <link rel="stylesheet" href="my-own.css">
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <h2>Edem Goodness</h2>
+            </div>
+            
+            <div class="menu-toggle" id="menuToggle">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#0000F5"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
+            </div>
+            <nav><ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#port">Portfolio</a></li>
+                <li><a href="#about">About me</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul></nav>
+        </header>
+        <main>
+            <section id="hero">
+                <div>
+                    <h1> Hello I'm <br>Edem Goodness</h1>
+                    <h1>I am a <span id="role"></span></h1><p>
+    I build responsive websites, create engaging visual designs,
+    and am currently learning product design and technology
+    development.
+</p>
+
+<a href="#port" class="btn">View My Work</a>
+<a href="#contact" class="btn2">Contact Me</a>
+                </div>
+                <div class="profile">
+                <img src="my-pic.png" alt="my-picture">
+                </div>
+            </section><section class="feature" id="port">
+    <div class="project">
+        <h1>My Portfolio</h1>
+        <p>
+            Here are some of the projects I've worked on as a web developer
+            and designer.
+        </p>
+    </div>
+
+    <div class="w7-work">
+        <div class="grid-card">
+            <img src="image2.jpg" alt="">
+            <h3>Drone Website</h3>
+            <p>A modern responsive website for a drone company.</p>
+            <a href="https://gem89goodness.github.io/dronea/">View Project</a>
+        </div>
+
+        <div class="grid-card">
+            <img src="camera4.jpeg" alt="">
+            <h3>Hotel Website</h3>
+            <p>A clean and elegant hotel booking website.</p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="grid-card">
+            <img src="heropic.jpeg" alt="">
+            <h3>Security Website</h3>
+            <p>A landing page for a security camera company.</p>
+            <a href="https://gem89goodness.github.io/security-camera/">View Project</a>
+        </div>
+
+        <div class="grid-card">
+            <img src="WhatsApp Image 2026-06-08 at 3.37.41 PM.jpeg" alt="">
+            <h3>Portfolio Website</h3>
+            <p>A personal portfolio showcasing my skills.</p>
+            <a href="index.html">View Project</a>
+        </div>
+
+        <div class="grid-card">
+            <img src="pexels-skyler-ewing-266953-10011796.jpg" alt="">
+            <h3>Bakery Website</h3>
+            <p>A responsive website for a Bakery business.</p>
+            <a href="https://gem89goodness.github.io/sweet-treat/">View Project</a>
+        </div>
+
+        <div class="grid-card">
+            <img src="About us.jpg" alt="">
+            <h3>Product Design</h3>
+            <p>Concept designs for future products and inventions.</p>
+            <a href="https://gem89goodness.github.io/dronea/">View Project</a>
+        </div>
+    </div>
+</section><section class="skills" id="about">
+    <div class="skill">
+
+        <div class="write">
+            <h1>About Me</h1>
+            <p>
+                I'm Edem Goodness, a passionate web developer,
+                graphics designer, and aspiring product designer.
+                I enjoy creating beautiful digital experiences
+                and solving problems through design and technology.
+            </p>
+        </div>
+
+        <div class="skill-grid">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Building clean and semantic web pages.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Responsive layouts, animations, and modern UI.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Adding interactivity and dynamic features.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Graphic Design</h3>
+                <p>Creating visual designs and brand assets.</p>
+            </div>
+
+        </div>
+    </div>
+</section><section class="contact" id="contact">
+
+    <div class="contact-title">
+        <h1>Get In Touch</h1>
+        <p>
+            Have a project in mind? Let's work together.
+        </p>
+    </div>
+
+    <form>
+
+        <input type="text"
+               placeholder="Your Name"
+               required>
+
+        <input type="email"
+               placeholder="Your Email"
+               required>
+
+        <textarea
+            placeholder="Your Message"
+            rows="6"
+            required></textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+        </main>
+        <footer>
+            <footer>
+
+    <div class="footer-content">
+
+        <h3>Edem Goodness</h3>
+
+        <p>
+            Web Developer • Graphics Designer • Product Designer
+        </p>
+
+        <div class="socials">
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Facebook</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Edem Goodness. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+        </footer>
+        <script>
+        const roles = [
+    "Web Developer",
+    "Graphics Designer",
+    "Product Designer",
+    "Frontend Developer"
+];
+
+let roleIndex = 0;
+let charIndex = 0;
+let currentRole = "";
+let isDeleting = false;
+
+function typeEffect() {
+    currentRole = roles[roleIndex];
+
+    if (!isDeleting) {
+        document.getElementById("role").textContent =
+            currentRole.substring(0, charIndex + 1);
+        charIndex++;
+
+        if (charIndex === currentRole.length) {
+            isDeleting = true;
+            setTimeout(typeEffect, 1500);
+            return;
+        }
+    } else {
+        document.getElementById("role").textContent =
+            currentRole.substring(0, charIndex - 1);
+        charIndex--;
+
+        if (charIndex === 0) {
+            isDeleting = false;
+            roleIndex = (roleIndex + 1) % roles.length;
+        }
+    }
+
+    setTimeout(typeEffect, isDeleting ? 50 : 100);
+}
+
+typeEffect();
+const menuToggle = document.getElementById("menuToggle");
+const nav = document.querySelector("nav");
+
+menuToggle.addEventListener("click", () => {
+    nav.classList.toggle("active");
+});
+</script>
+    </body>
+</html>
